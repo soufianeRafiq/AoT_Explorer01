@@ -6,7 +6,7 @@ Application Android (Kotlin + Jetpack Compose) qui explore l'univers de
 
 Projet final du module **Développement Android — Kotlin** (EPSI).
 
-**Binôme : Soufiane Rafiq & Honoré Avekor.**
+**trinôme : Soufiane Rafiq & Honoré Avekor hamza chebbi.**
 
 ---
 
