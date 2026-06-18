@@ -1,0 +1,21 @@
+# Fichiers de build
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Modules
+app/build/
+
+# Kotlin
+.kotlin/
+
+# On garde le wrapper Gradle pour permettre ./gradlew sans installation préalable
+!gradle/wrapper/gradle-wrapper.jar
